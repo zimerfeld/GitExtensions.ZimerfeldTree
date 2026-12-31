@@ -80,3 +80,8 @@ Sempre que publicar a `main` (após a integração/release):
 
 Assim o ciclo GitFlow fecha: produção sai da `main`, a `develop` fica alinhada e
 já existe uma branch de trabalho pronta para a próxima entrega.
+
+## ⛔ Trava do dono: nada é apagado sem ordem (2026-12-30)
+
+- **NUNCA apagar nada sem ordem expressa do dono** (2026-12-30) — arquivo, pasta, repositório, worktree, branch, backup, dado ou item da Lixeira: o Claude não tem autoridade para decidir apagar. Prevalece sobre TODA rotina de limpeza/poda/higiene destas regras e das skills (`/encerrar`, `/limpar`, `/publicar`, retenção de dumps etc.): nelas, listar o que seria apagado e esperar o dono mandar. Vale também para mover à Lixeira e para sobrescrever.
+- **Limpeza só no repositório da conversa** (2026-12-30) — nenhuma skill, script ou rotina de limpeza toca outro repositório, pasta irmã ou `*-backups`, nem com `MULTIPLO` no título.
